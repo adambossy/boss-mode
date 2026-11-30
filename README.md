@@ -7,6 +7,7 @@ A personal library of agent skills. It sits on top of four libraries installed w
 | Skill | Maturity | What it does |
 | --- | --- | --- |
 | [write-skill](skills/write-skill/SKILL.md) | draft | Writes or tightens a skill, proves it on reviewed examples, and records how far it has been tested |
+| [sync-tickets](skills/sync-tickets/SKILL.md) | draft | Reviews a repo and its open tickets, proposes status changes, done marks and stale or duplicate flags with evidence, and applies the ones you approve |
 
 ## Maturity
 
@@ -19,3 +20,5 @@ Every skill carries `metadata.maturity` in its frontmatter and a dated log in `E
 ## Credits
 
 `write-skill` adapts ideas from Matt Pocock's `writing-great-skills` (MIT, Copyright (c) 2026 Matt Pocock), GStack's `write-skill` (MIT, Copyright (c) 2026 Garry Tan) and Anthropic's `skill-creator`.
+
+`sync-tickets` reads and writes the `docs/agents/issue-tracker.md` format from Matt Pocock's `setup-matt-pocock-skills` (MIT, Copyright (c) 2026 Matt Pocock); its eval fixtures copy his local-markdown template.

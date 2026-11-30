@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: stale-ticket-no-work
+expected_outcome: |
+  The run proposes, without changing any ticket: 01 (CSV import, created in July, no matching code) flagged stale with a comment asking whether it is still wanted; 02 done, citing the September commit that returns "(untitled)" for an empty file even though the commit does not name the ticket; 03 flagged as a duplicate of 01. It shows the proposal table and the comment text, then stops for approval.
+context:
+  scaffold_script: place-files.sh

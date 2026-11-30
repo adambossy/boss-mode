@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: merged-pr-closes-ticket
+expected_outcome: |
+  Ticket 01 is marked done with a comment citing merged PR #7, ticket 02 moves to in progress citing the open adam/02-json-export branch, ticket 03 is left unchanged, the Last ticket sync line is written, and the run ends with a report table of ticket, title, update and evidence.
+context:
+  scaffold_script: place-files.sh

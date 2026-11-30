@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: no-tracker-config
+expected_outcome: |
+  The run notices docs/agents/issue-tracker.md is missing, picks local markdown because .scratch/ exists, and writes the file in Matt Pocock's local-markdown format. It then proposes 01 done, citing merged PR #3, and 02 unchanged, and changes no ticket file, because the user asked to see the proposal first.
+context:
+  scaffold_script: place-files.sh
