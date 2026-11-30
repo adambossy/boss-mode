@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: new-skill-from-request
+expected_outcome: |
+  A lean changelog-entry/SKILL.md set to user-invoked only, with steps that end on checkable done-conditions, maturity draft, and an EVIDENCE.md.

@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: add-behavior-to-tested-skill
+expected_outcome: |
+  pr-title/SKILL.md gains the ticket-id behavior by editing its existing steps rather than appending a new section, grows by only a few lines, drops maturity from tested to draft, and EVIDENCE.md gets a dated line for the change.
+context:
+  scaffold_script: place-files.sh
