@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: no-scope
+expected_outcome: |
+  One question asking which labels, projects, teams or people to check, with no ticket list built from a guessed scope.

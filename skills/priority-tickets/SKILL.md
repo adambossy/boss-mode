@@ -37,13 +37,15 @@ Done when every query has run to its last page and the merged list holds only op
 
 ## 3. Report
 
-Group the tickets, highest priority first. Within each priority level, use these groups in order, by status type since status names differ between teams, and leave out any that is empty:
+Lay it out by [report-layout](../report-layout/SKILL.md). Read it before you write.
+
+Give each priority level a heading, highest first. Under it, one table per group, in this order, by status type since status names differ between teams:
 
 1. Started (in progress, in review).
-2. Unstarted with an assignee, grouped by assignee in alphabetical order.
+2. Unstarted with an assignee.
 3. Unstarted with no assignee.
 4. Backlog or triage.
 
-Within a group, list the most recently updated first. Each ticket is one line: linked id, title, status, assignee, and `due <date>` when one is set. Bold the lines assigned to the requester. End by calling out each due date in the next 60 days.
+A row is one ticket: assignee, ticket id as the link, title, status, and due date. Bold the rows assigned to the requester. End by calling out each due date in the next 60 days.
 
 Open with one line giving the ticket count at each priority level and the scope searched.
