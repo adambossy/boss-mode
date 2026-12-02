@@ -9,7 +9,7 @@ Issues for this repo live in Linear, team `<TEAM>`, project `<PROJECT or "any">`
 
 ## Conventions
 
-- **List issues**: `list_issues` with `team: <TEAM>`, `project: <PROJECT>`, and each state that is not Done or Canceled.
+- **List issues**: `list_issues` with `team: <TEAM>`, `project: <PROJECT>`, and each state that is not Done or Canceled. For a scoped run, call it once per label (`label:`) and once per project (`project:`) in the scope, and merge the results by id. For a project name pattern, find the matching projects with `list_projects` first.
 - **Read an issue**: `get_issue` with the id (`<TEAM>-123`), then `list_comments`.
 - **Comment on an issue**: `save_comment` with the issue id and body.
 - **Change status**: `list_issue_statuses` for the team, then `save_issue` with the id and the status name.

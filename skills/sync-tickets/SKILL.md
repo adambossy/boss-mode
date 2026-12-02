@@ -1,6 +1,7 @@
 ---
 name: sync-tickets
 description: Review a repo and every open ticket in its issue tracker, then bring the tracker up to date with what the code shows, after the user approves each change. Use when asked to sync tickets, update the tracker or backlog from the repo, close tickets that already shipped, or find stale or duplicate tickets.
+argument-hint: "[scope: labels, projects or name patterns; tickets matching any are synced]"
 metadata:
   maturity: draft
 ---
@@ -25,7 +26,7 @@ Done when the file exists and names how to list, comment on, and close a ticket,
 
 ## 2. Review the repo
 
-Find the review window. The `Last ticket sync:` line in the config file gives a date and commit. With no line, start at the oldest open ticket's creation date.
+Find the review window. A `Last ticket sync:` line in the config file with the same scope as this run (step 3) gives a date and commit. With no such line, start at the oldest open ticket's creation date.
 
 Collect, for that window:
 
@@ -37,7 +38,9 @@ Done when you hold a list of merged work, in-flight work and their links.
 
 ## 3. List the open tickets
 
-List every ticket in a state that is not done, for this repo or its project only. Read each ticket's body and comments.
+List every ticket in a state that is not done, within the scope. Read each ticket's body and comments.
+
+The scope comes from the user's request: labels, projects, or a pattern for either, such as "the `Mobile` label, or any project named `Mobile*`". A ticket is in scope when it matches any of them. With no scope given, the scope is the repo's project. If no single project maps to the repo and the open tickets span more than one, ask the user for a scope before you list.
 
 ## 4. Match each ticket to evidence
 
@@ -83,11 +86,11 @@ Below the tables, give the exact text of each comment you will post. A group sha
 
 The tracker is shared state, so apply only the rows the user approved, using the config file's operations. Each Done, Stale and Duplicate row gets its comment, with the evidence link, before any status change.
 
-Then set the `Last ticket sync:` line in `docs/agents/issue-tracker.md` to today's date and the default branch's short commit hash.
+Then set the `Last ticket sync:` line for this scope in `docs/agents/issue-tracker.md` to today's date, the default branch's short commit hash, and the scope, such as `Last ticket sync: 2026-12-02 a1b2c3d (label Mobile, projects Mobile*)`. Keep one line per scope.
 
 ## 7. Report
 
-End with this table, with the same rows as the proposal: one per ticket, or, with more than 30 tickets, one per proposed ticket and per group:
+Start with the scope and how many open tickets it held. Then give this table, with the same rows as the proposal: one per ticket, or, with more than 30 tickets, one per proposed ticket and per group:
 
 | Ticket | Title | Update | Evidence |
 | --- | --- | --- | --- |
