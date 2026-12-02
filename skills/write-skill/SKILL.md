@@ -48,7 +48,7 @@ Then reread sentence by sentence and cut:
 
 ## 3. Prove it on examples
 
-Run Anthropic's `skill-creator` skill for the mechanics: 2 to 3 realistic prompts saved as case folders under `evals/`, each run with and without the skill, then its review viewer so the user reads every output and leaves feedback. Start the viewer through [scripts/review.py](scripts/review.py), which takes skill-creator's folder and then the viewer's own arguments, so markdown outputs show rendered. Its writing guide is replaced by section 2.
+Run Anthropic's `skill-creator` skill for the mechanics: 2 to 3 realistic prompts saved as case folders under `evals/`, each run with and without the skill, then its review viewer so the user reads every output and leaves feedback. Start the viewer through [scripts/review.py](scripts/review.py), which takes skill-creator's folder and then the viewer's own arguments, so markdown outputs show rendered. Pass a `--port` no other session uses: the viewer kills whatever already holds its port, which defaults to 3117. Its writing guide is replaced by section 2.
 
 Revise from the feedback, fixing the cause in a way that holds beyond these examples. Repeat until the user approves every output or a round changes nothing.
 
