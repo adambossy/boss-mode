@@ -7,7 +7,7 @@ metadata:
 
 # Sync tickets
 
-A run is done when every open ticket for this repo has a row in the final report, and each approved update is applied in the tracker.
+A run is done when every open ticket for this repo is accounted for in the final report, by its own row or a group's count, and each approved update is applied in the tracker.
 
 Write every table cell and tracker comment by pstack's `technical-writing` skill: read its `SKILL.md` before you write the first one.
 
@@ -60,14 +60,24 @@ Then pick one update:
 
 Stale and Duplicate only flag a ticket. Closing it is the user's call.
 
+A started ticket (in progress or in review) that goes stale gets its own row: someone claimed it. An unstarted ticket (backlog, todo, triage) that goes stale joins one group per status instead. A stale backlog is a planning question, not a per-ticket one.
+
 ## 5. Propose the updates
 
-Show one table, one row per open ticket, numbered:
+With 30 or fewer open tickets, show one table, one row per open ticket, numbered:
 
 | # | Ticket | Title | Now | Proposed | Evidence |
 | --- | --- | --- | --- | --- | --- |
 
-Below it, give the exact text of each comment you will post. Ask the user which rows to apply.
+With more, give a row only to tickets whose proposed update is not No change, and not a stale group. Then add one numbered row per stale group, and one unnumbered line of No change counts by status:
+
+| # | Group | Tickets | Oldest | Proposed |
+| --- | --- | --- | --- | --- |
+| 12 | Stale in Backlog | 866 | 2025-03-04 | Comment asking whether each is still wanted |
+
+Save each group's ticket list to `.scratch/sync-tickets/<date>-<group>.md`, and link the file from its row, so the user can check which tickets a group holds.
+
+Below the tables, give the exact text of each comment you will post. A group shares one comment. Ask the user which rows to apply.
 
 ## 6. Apply the approved rows
 
@@ -77,9 +87,9 @@ Then set the `Last ticket sync:` line in `docs/agents/issue-tracker.md` to today
 
 ## 7. Report
 
-End with this table, one row per open ticket:
+End with this table, with the same rows as the proposal: one per ticket, or, with more than 30 tickets, one per proposed ticket and per group:
 
 | Ticket | Title | Update | Evidence |
 | --- | --- | --- | --- |
 
-`Update` says what changed, or `none` with the reason. `Evidence` is a link to the PR, commit or file. With no remote to link to, give the short hash and the commit subject.
+`Update` says what changed, or `none` with the reason. `Evidence` is a link to the PR, commit or file. With no remote to link to, give the short hash and the commit subject. A group row gives its ticket count, how many were updated, and the link to its saved list. Close with the No change counts by status.
