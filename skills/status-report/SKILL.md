@@ -72,14 +72,24 @@ With a last report, list what changed since it:
 
 ## 6. Write and save the report
 
-Lay it out by [report-layout](../report-layout/SKILL.md): items go in tables, and prose keeps one link per sentence. Write the prose by pstack's `technical-writing` skill. Read both before you write.
+Lay it out by [report-layout](../report-layout/SKILL.md): items in tables, fields on their own lines, everything else in one-sentence bullets. Read it and pstack's `technical-writing` skill before you write.
 
 ```markdown
 # <Workstream or people> status, <today>
 
-Window: <start> to <today>, since the report of <date> | People: <names> | Sources: <each source, and why any was unreachable>
+**Window:** <start> to <today>, <since the report of <date> | first report>
 
-<2 to 3 sentences: the state of the work and the one thing that most needs attention.>
+**People**
+- <one person per bullet>
+
+**Sources**
+- <one source per bullet, with why it was unreachable if it was>
+
+**Filters**
+- <one filter per bullet>
+
+## Summary
+- <up to 3 one-sentence bullets: the state of the work, then the one thing that most needs attention>
 
 ## Needs attention
 | Owner | What is stuck | Waits on, or days idle | Links |
@@ -92,9 +102,15 @@ Window: <start> to <today>, since the report of <date> | People: <names> | Sourc
 
 ## In flight
 | Owner | What changed | Links |
+
+## No evidence
+| Person | Sources searched | Accounts used |
+
+## Notes
+- <one fact per bullet: scope calls, assumptions, items left out, where the files were saved>
 ```
 
-Needs attention holds the blocked and stale items. The Owner column carries the person, so there is no section per person. Leave out a table with no rows, and "Changed since last report" on a first report. List people with no evidence in one line after the tables, with the sources searched and the accounts used.
+Needs attention holds the blocked and stale items. The Owner column carries the person, so there is no section per person. Leave out a table or section with nothing in it, and "Changed since last report" on a first report.
 
 Save the report as `<reports folder>/<workstream or people slug>/<today>.md`, the filters and people as `<reports folder>/<slug>/scope.md`, and the account map as `<reports folder>/people.md`. The reports folder is the one the user names. The default is `.scratch/status-reports/` in the current repo.
 

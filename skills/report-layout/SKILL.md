@@ -1,19 +1,26 @@
 ---
 name: report-layout
-description: Lay out a report, digest or update that lists many items, each with an owner, a link, a state or a description, as tables instead of linked prose. Use when writing a status report, standup or weekly summary, a list of PRs, tickets or incidents, a changelog or release digest, or any reply that would put two or more links in one sentence or bullet.
+description: Lay out a report, digest or update that lists many items, each with an owner, a link, a state or a description, as tables, short fields and bullets instead of linked prose. Use when writing a status report, standup or weekly summary, a list of PRs, tickets or incidents, a changelog or release digest, or any reply that would put two or more links in one sentence or bullet.
 metadata:
   maturity: draft
 ---
 
 # Report layout
 
-A reader scans a report for one field at a time: whose work, which PR, what state. Prose that strings items, links and owners together hides every field. A run is done when each list of items sits in a table and every remaining sentence carries at most one link.
+A reader scans a report for one fact at a time: whose work, which PR, what state, what window. Every fact needs a place the eye can land on by itself. A run is done when items sit in tables, fields sit on their own lines, and everything else is short bullets.
 
-## 1. Find the items and their fields
+## 1. Sort the content into four shapes
 
-List the things the report is about: PRs, tickets, people, incidents, decisions. For each, note the fields you have: owner, link, state, what changed, date or age, what it waits on.
+| Shape | What goes in it | Layout |
+| --- | --- | --- |
+| Items | things with two or more fields each: PRs, tickets, findings, people's work, blockers | a table, by step 2 |
+| Fields | one labeled value that frames the report: window, people, sources, filters, project, status | its own line, by step 3 |
+| Notes | facts about scope, assumptions, gaps, where files were saved | bullets, by step 3 |
+| Summary | the state of the work and the one thing that most needs attention | up to 3 bullets, by step 3 |
 
-Done when you can name the row unit (one item per row) and the fields that differ from item to item.
+A numbered list of findings, a paragraph per person, and a run of linked bullets are all items, so they become tables.
+
+Done when every piece of content has a shape.
 
 ## 2. Build the tables
 
@@ -29,16 +36,25 @@ Done when you can name the row unit (one item per row) and the fields that diffe
 
 Sort rows inside a table by the left column, then by date.
 
-Done when every list of items with two or more fields is a table.
+Done when every list of items is a table.
 
-## 3. Keep prose to what a table cannot say
+## 3. Keep everything outside the tables to one fact per line
 
-Prose holds the top summary (two or three sentences), the one thing that most needs attention, and notes on scope or sources. Each sentence carries at most one link. A sentence that needs a second link, or that lists items, becomes table rows. Write the prose by pstack's `technical-writing` skill.
+- **A field** is one line, `**Label:** value`. A field that holds several values (people, sources, filters) is a `**Label**` line followed by one bullet per value.
+- **A note** is one bullet holding one sentence. Group notes under a short heading such as Notes or Assumptions.
+- **The summary** is at most 3 bullets, one sentence each, right under the title and fields.
+- **A link** outside a table appears at most once per bullet or line.
+- Separate blocks with a blank line, so no two fields or bullets run together into one paragraph.
+
+Write the words by pstack's `technical-writing` skill: short sentences, the real names, nothing a reader has to decode.
+
+Done when no paragraph outside a table runs longer than one sentence.
 
 ## 4. Check before sending
 
-- No sentence or bullet holds two or more links.
-- No cell holds more than one sentence.
-- Link text is a short label, never a title or a raw URL.
+- Every list of items is a table, including findings, blockers and per-person work.
+- Every field sits on its own line, and every value in a multi-value field has its own bullet.
+- Every bullet holds one sentence and at most one link.
+- No cell holds more than one sentence, and link text is a short label, never a title or a raw URL.
 
-Done when all three hold.
+Done when all four hold.
