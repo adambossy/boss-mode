@@ -20,13 +20,13 @@ Settle these, asking once for whatever is missing. Take each from the request or
 - **People**: the people to report on. With a workstream and no people, report on everyone with work in scope. With people and no workstream, report on all of their work.
 - **Window**: from the date of the last report to today, unless the request gives a start date. Look for the last report in the reports folder (step 6). With no last report, use the last 7 days and say that this is the first report.
 
-Done when the report header can state the filters, the people and the window.
+Done when you can name the filters, the people and the window.
 
 ## 2. Map each person to their accounts
 
 Build one row per person: name, email, tracker user, code-host login, chat handle. Start from `people.md` in the reports folder if it exists. Fill gaps from user lists in each tool, and from the author and assignee fields on the work you find. A login that does not match a name is a lead. Confirm it from an email, a profile or an assignee before you use it.
 
-Done when every person has a row. A blank cell means that you searched for the account and did not find it, and the report says so.
+Done when every person has a row. A blank cell means that you searched for the account and did not find it.
 
 ## 3. Gather evidence from each source
 
@@ -58,7 +58,7 @@ Give each item one state, using the first row that matches:
 | Stale | started, and no commit, PR update, ticket change or message for 7 or more days |
 | In flight | started, with activity in the last 7 days |
 
-Started means in progress, in review, or with an open PR. Leave out tickets that nobody has started, and items outside the workstream. If an item's scope is unclear, keep it and mark it.
+Started means in progress, in review, or with an open PR. Leave out tickets that nobody has started, and items outside the workstream. If an item's scope is unclear, keep it and say so in its row.
 
 Done when every item has a state, an owner and at least one link. An item with no link leaves the report.
 
@@ -79,14 +79,7 @@ Lay it out by [report-layout](../report-layout/SKILL.md): items in tables, field
 
 **Window:** <start> to <today>, <since the report of <date> | first report>
 
-**People**
-- <one person per bullet>
-
-**Sources**
-- <one source per bullet, with why it was unreachable if it was>
-
-**Filters**
-- <one filter per bullet>
+**Unreachable:** <each source that failed, and why>
 
 ## Summary
 - <up to 3 one-sentence bullets: the state of the work, then the one thing that most needs attention>
@@ -105,12 +98,9 @@ Lay it out by [report-layout](../report-layout/SKILL.md): items in tables, field
 
 ## No evidence
 | Person | Sources searched | Accounts used |
-
-## Notes
-- <one fact per bullet: scope calls, assumptions, items left out, where the files were saved>
 ```
 
-Needs attention holds the blocked and stale items. The Owner column carries the person, so there is no section per person. Leave out a table or section with nothing in it, and "Changed since last report" on a first report.
+Needs attention holds the blocked and stale items. The Owner column carries the person, so there is no section per person. Leave out the Unreachable line when every source answered, any table with no rows, and "Changed since last report" on a first report. The report holds nothing else: people, filters and sources live in `scope.md`, and scope calls, assumptions and file paths stay out.
 
 Save the report as `<reports folder>/<workstream or people slug>/<today>.md`, the filters and people as `<reports folder>/<slug>/scope.md`, and the account map as `<reports folder>/people.md`. The reports folder is the one the user names. The default is `.scratch/status-reports/` in the current repo.
 
