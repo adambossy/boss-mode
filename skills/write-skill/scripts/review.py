@@ -4,6 +4,7 @@
 Usage: review.py <skill-creator dir> <generate_review.py args...>
 """
 import sys
+from http.server import ThreadingHTTPServer
 from pathlib import Path
 
 viewer_dir = Path(sys.argv.pop(1)) / "eval-viewer"
@@ -36,6 +37,9 @@ RENDER = """
   renderMarkdown();
 </script>
 </body>"""
+
+# A browser's idle preconnect otherwise blocks the viewer's one-at-a-time server.
+gr.HTTPServer = ThreadingHTTPServer
 
 _generate_html = gr.generate_html
 gr.generate_html = lambda *a, **k: _generate_html(*a, **k).replace("</body>", RENDER, 1)
