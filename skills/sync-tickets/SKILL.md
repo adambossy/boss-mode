@@ -21,7 +21,7 @@ If the file is missing, set it up, then continue:
 2. Ask the user one question: the default, or Linear, or another tracker described in one paragraph.
 3. Write the file. For GitHub, GitLab or local markdown, copy the matching `issue-tracker-*.md` template from Matt's `setup-matt-pocock-skills` skill. For Linear, use [references/linear.md](references/linear.md). For any other tracker, write the user's paragraph as the file.
 
-Done when the file exists and names how to list, comment on, and close a ticket.
+Done when the file exists and names how to list, comment on, and close a ticket, and which status means in progress and which means done. If it names no such status, add `in-progress` and `done` to the file and use them.
 
 ## 2. Review the repo
 
