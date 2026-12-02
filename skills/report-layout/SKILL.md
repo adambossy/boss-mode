@@ -18,7 +18,7 @@ A reader scans a report for one fact at a time: whose work, which PR, what state
 | Notes | facts about scope, assumptions, gaps, where files were saved | bullets, by step 3 |
 | Summary | the state of the work and the one thing that most needs attention | up to 3 bullets, by step 3 |
 
-A numbered list of findings, a paragraph per person, and a run of linked bullets are all items, so they become tables.
+A numbered list of findings, a paragraph per person, and a run of linked bullets are all items, so they become tables. An answer about one item stays prose: one to four sentences, each with at most one link.
 
 Done when every piece of content has a shape.
 
@@ -28,15 +28,15 @@ Done when every piece of content has a shape.
 | --- | --- |
 | Row | one item. A ticket and its PRs are one item, so their links share one cell. |
 | Columns | one per field that differs across rows. A field with the same value in every row goes in the table's heading instead. |
-| Column order | the field the reader looks up first on the left (usually owner or state), then what changed, then links, then date or age. |
+| Column order | the group first, then the field the reader looks up next (usually owner), then what changed, then links, then date or age. |
 | What changed | one plain clause about the effect, under about 15 words, with no links and no ticket or PR numbers. |
 | Links | short labels only: `#1234`, `ABC-123`, `spec`, `thread`. Several links in one cell are separated by commas. |
 | Empty cell | `—`. |
-| Grouping | one table per group the reader acts on differently, such as Needs attention, Shipped and In flight, each under a short heading. A group with no items is left out. |
+| Grouping | alike items share one table, with the group (such as Needs attention, In flight, Shipped) as its first column, because separate markdown tables size their columns separately and never line up. Items that need different columns go in a separate table. |
 
-Sort rows inside a table by the left column, then by date.
+Sort rows by group, most urgent group first, then by owner, then by date.
 
-Done when every list of items is a table.
+Done when every list of items is a table, and alike items share one.
 
 ## 3. Keep everything outside the tables to one fact per line
 
@@ -52,7 +52,7 @@ Done when no paragraph outside a table runs longer than one sentence.
 
 ## 4. Check before sending
 
-- Every list of items is a table, including findings, blockers and per-person work.
+- Every list of items is a table, including findings, blockers and per-person work, and alike items share one table.
 - Every field sits on its own line, and every value in a multi-value field has its own bullet.
 - Every bullet holds one sentence and at most one link.
 - No cell holds more than one sentence, and link text is a short label, never a title or a raw URL.

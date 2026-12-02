@@ -84,23 +84,11 @@ Lay it out by [report-layout](../report-layout/SKILL.md): items in tables, field
 ## Summary
 - <up to 3 one-sentence bullets: the state of the work, then the one thing that most needs attention>
 
-## Needs attention
-| Owner | What is stuck | Waits on, or days idle | Links |
-
-## Changed since last report
-| Change | Owner | Item | Links |
-
-## Shipped
-| Owner | What changed | Links |
-
-## In flight
-| Owner | What changed | Links |
-
-## No evidence
-| Person | Sources searched | Accounts used |
+## Work
+| State | Owner | Item | Status | Since last report | Links |
 ```
 
-Needs attention holds the blocked and stale items. The Owner column carries the person, so there is no section per person. Leave out the Unreachable line when every source answered, any table with no rows, and "Changed since last report" on a first report. The report holds nothing else: people, filters and sources live in `scope.md`, and scope calls, assumptions and file paths stay out.
+Every item is one row of the one table, sorted by State (Blocked, Stale, In flight, Shipped, Dropped), then by Owner. Item is what the work does for a user, in a short clause. Status is what the reader needs about the row: what it waits on, days idle, review state, or merge date. Since last report is new, shipped, became blocked, became stale, blocker cleared, or `—`; leave the column out on a first report. Dropped rows are items from the last report that no longer qualify, with the reason (canceled, out of scope, reassigned) in Status. A person with no evidence gets one row with State `No evidence`, Item `—`, and the sources searched in Status. The Owner column carries the person, so there is no section per person. Leave out the Unreachable line when every source answered. The report holds nothing else: people, filters and sources live in `scope.md`, and scope calls, assumptions and file paths stay out.
 
 Save the report as `<reports folder>/<workstream or people slug>/<today>.md`, the filters and people as `<reports folder>/<slug>/scope.md`, and the account map as `<reports folder>/people.md`. The reports folder is the one the user names. The default is `.scratch/status-reports/` in the current repo.
 
