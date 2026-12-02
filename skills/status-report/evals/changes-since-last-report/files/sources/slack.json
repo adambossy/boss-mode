@@ -1,0 +1,14 @@
+{
+  "workspace": "harbor",
+  "exported_at": "2026-12-02T09:00:00Z",
+  "users": [
+    {"id": "U11INES", "name": "Ines Duarte", "handle": "ines"},
+    {"id": "U12RAVI", "name": "Ravi Menon", "handle": "ravi"},
+    {"id": "U13KOFI", "name": "Kofi Asante", "handle": "kofi"}
+  ],
+  "messages": [
+    {"channel": "#mobile-onboarding", "user": "U11INES", "ts": "2026-11-25T10:00:00Z", "permalink": "https://harbor.slack.com/archives/C0MOBONB/p1764064800", "text": "We're dropping the custom push prompt (MOB-34). The iOS system prompt tested fine on its own."},
+    {"channel": "#mobile-onboarding", "user": "U12RAVI", "ts": "2026-11-27T14:30:00Z", "permalink": "https://harbor.slack.com/archives/C0MOBONB/p1764253800", "text": "Security set up the IdP sandbox, so MOB-33 is unblocked. PR to follow."},
+    {"channel": "#mobile-onboarding", "user": "U13KOFI", "ts": "2026-11-30T09:15:00Z", "permalink": "https://harbor.slack.com/archives/C0MOBONB/p1764494100", "text": "MOB-39 is waiting on the data team to approve the event schema."}
+  ]
+}

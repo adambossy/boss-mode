@@ -1,0 +1,24 @@
+{
+  "exported_at": "2026-12-02T09:00:00Z",
+  "team": "HB",
+  "users": [
+    {"name": "Priya Natarajan", "email": "priya@harbor.example"},
+    {"name": "Tomás Ruiz", "email": "tomas@harbor.example"},
+    {"name": "Wen Li", "email": "wen@harbor.example"},
+    {"name": "Sam Okafor", "email": "sam@harbor.example"},
+    {"name": "Dana Kim", "email": "dana@harbor.example"}
+  ],
+  "projects": [
+    {"name": "Invoice Export", "url": "https://linear.app/harbor/project/invoice-export-7c1e", "lead": "Priya Natarajan"},
+    {"name": "Auth Hardening", "url": "https://linear.app/harbor/project/auth-hardening-31aa", "lead": "Priya Natarajan"}
+  ],
+  "issues": [
+    {"id": "HB-201", "title": "Export: CSV column mapping", "url": "https://linear.app/harbor/issue/HB-201", "project": "Invoice Export", "assignee": "Priya Natarajan", "status": "Done", "statusType": "completed", "labels": [], "createdAt": "2026-11-10", "updatedAt": "2026-11-27", "completedAt": "2026-11-27", "gitBranchName": "priya/hb-201-csv-column-mapping"},
+    {"id": "HB-202", "title": "Export: PDF invoice layout", "url": "https://linear.app/harbor/issue/HB-202", "project": "Invoice Export", "assignee": "Tomás Ruiz", "status": "In Review", "statusType": "started", "labels": [], "createdAt": "2026-11-12", "updatedAt": "2026-12-01", "completedAt": null, "gitBranchName": "tomas/hb-202-pdf-invoice-layout"},
+    {"id": "HB-203", "title": "Export: S3 delivery to customer bucket", "url": "https://linear.app/harbor/issue/HB-203", "project": "Invoice Export", "assignee": "Wen Li", "status": "In Progress", "statusType": "started", "labels": [], "createdAt": "2026-11-12", "updatedAt": "2026-11-30", "completedAt": null, "gitBranchName": "wen/hb-203-s3-delivery"},
+    {"id": "HB-204", "title": "Export: scheduled exports", "url": "https://linear.app/harbor/issue/HB-204", "project": "Invoice Export", "assignee": "Sam Okafor", "status": "In Progress", "statusType": "started", "labels": [], "createdAt": "2026-11-03", "updatedAt": "2026-11-14", "completedAt": null, "gitBranchName": "sam/hb-204-scheduled-exports"},
+    {"id": "HB-205", "title": "Export: XLSX format", "url": "https://linear.app/harbor/issue/HB-205", "project": "Invoice Export", "assignee": null, "status": "Backlog", "statusType": "backlog", "labels": [], "createdAt": "2026-10-30", "updatedAt": "2026-10-30", "completedAt": null, "gitBranchName": "hb-205-xlsx-format"},
+    {"id": "HB-210", "title": "Export: retry failed deliveries", "url": "https://linear.app/harbor/issue/HB-210", "project": null, "assignee": "Wen Li", "status": "Todo", "statusType": "unstarted", "labels": [], "createdAt": "2026-11-28", "updatedAt": "2026-11-28", "completedAt": null, "gitBranchName": "wen/hb-210-retry-failed-deliveries"},
+    {"id": "HB-150", "title": "Fix login redirect loop on expired sessions", "url": "https://linear.app/harbor/issue/HB-150", "project": "Auth Hardening", "assignee": "Priya Natarajan", "status": "Done", "statusType": "completed", "labels": ["bug"], "createdAt": "2026-11-19", "updatedAt": "2026-11-26", "completedAt": "2026-11-26", "gitBranchName": "priya/hb-150-login-redirect-loop"}
+  ]
+}

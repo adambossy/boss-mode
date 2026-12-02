@@ -1,0 +1,8 @@
+{
+  "workspace": "Harbor",
+  "exported_at": "2026-12-02T09:00:00Z",
+  "pages": [
+    {"title": "Invoice Export: delivery spec", "url": "https://www.notion.so/harbor/Invoice-Export-delivery-spec-4f2a9c", "created_by": "Wen Li", "last_edited_by": "Wen Li", "last_edited_time": "2026-11-28T14:00:00Z", "summary": "Adds a section on customer-owned S3 buckets and the IAM policy customers must grant."},
+    {"title": "Q4 offsite agenda", "url": "https://www.notion.so/harbor/Q4-offsite-agenda-9b31e0", "created_by": "Dana Kim", "last_edited_by": "Priya Natarajan", "last_edited_time": "2026-11-29T10:00:00Z", "summary": "Agenda and travel notes for the December offsite."}
+  ]
+}

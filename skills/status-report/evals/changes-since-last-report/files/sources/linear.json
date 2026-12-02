@@ -1,0 +1,13 @@
+{
+  "exported_at": "2026-12-02T09:00:00Z",
+  "team": "MOB",
+  "projects": [{"name": "Mobile Onboarding", "url": "https://linear.app/harbor/project/mobile-onboarding-a90f", "lead": "Ines Duarte"}],
+  "issues": [
+    {"id": "MOB-31", "title": "Onboarding: welcome carousel", "url": "https://linear.app/harbor/issue/MOB-31", "project": "Mobile Onboarding", "assignee": "Ines Duarte", "status": "Done", "statusType": "completed", "labels": [], "updatedAt": "2026-11-26", "completedAt": "2026-11-26", "canceledAt": null, "gitBranchName": "ines/mob-31-welcome-carousel"},
+    {"id": "MOB-33", "title": "Onboarding: SSO sign-up", "url": "https://linear.app/harbor/issue/MOB-33", "project": "Mobile Onboarding", "assignee": "Ravi Menon", "status": "In Progress", "statusType": "started", "labels": [], "updatedAt": "2026-12-01", "completedAt": null, "canceledAt": null, "gitBranchName": "ravi/mob-33-sso-signup"},
+    {"id": "MOB-34", "title": "Onboarding: custom push permission prompt", "url": "https://linear.app/harbor/issue/MOB-34", "project": "Mobile Onboarding", "assignee": "Ravi Menon", "status": "Canceled", "statusType": "canceled", "labels": [], "updatedAt": "2026-11-25", "completedAt": null, "canceledAt": "2026-11-25", "gitBranchName": "ravi/mob-34-push-prompt"},
+    {"id": "MOB-35", "title": "Onboarding: progress checklist", "url": "https://linear.app/harbor/issue/MOB-35", "project": "Mobile Onboarding", "assignee": "Kofi Asante", "status": "In Progress", "statusType": "started", "labels": [], "updatedAt": "2026-11-21", "completedAt": null, "canceledAt": null, "gitBranchName": "kofi/mob-35-progress-checklist"},
+    {"id": "MOB-38", "title": "Onboarding: email verification step", "url": "https://linear.app/harbor/issue/MOB-38", "project": "Mobile Onboarding", "assignee": "Ines Duarte", "status": "In Progress", "statusType": "started", "labels": [], "createdAt": "2026-11-28", "updatedAt": "2026-12-01", "completedAt": null, "canceledAt": null, "gitBranchName": "ines/mob-38-email-verification"},
+    {"id": "MOB-39", "title": "Onboarding: analytics events", "url": "https://linear.app/harbor/issue/MOB-39", "project": "Mobile Onboarding", "assignee": "Kofi Asante", "status": "In Progress", "statusType": "started", "labels": ["blocked"], "createdAt": "2026-11-25", "updatedAt": "2026-11-30", "completedAt": null, "canceledAt": null, "gitBranchName": "kofi/mob-39-analytics-events"}
+  ]
+}

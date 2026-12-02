@@ -6,6 +6,7 @@ A personal library of agent skills. It sits on top of four libraries installed w
 
 | Skill | Maturity | What it does |
 | --- | --- | --- |
+| [status-report](skills/status-report/SKILL.md) | draft | Reports what shipped, what is in flight, and what is blocked or stale for a workstream or a set of people, with a link on every item |
 | [write-skill](skills/write-skill/SKILL.md) | draft | Writes or tightens a skill, proves it on reviewed examples, and records how far it has been tested |
 
 ## Maturity

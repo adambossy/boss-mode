@@ -1,0 +1,10 @@
+{
+  "repo": "harbor-labs/harbor-mobile",
+  "exported_at": "2026-12-02T09:00:00Z",
+  "pull_requests": [
+    {"number": 501, "title": "MOB-31 welcome carousel", "url": "https://github.com/harbor-labs/harbor-mobile/pull/501", "author": "iduarte", "state": "merged", "updatedAt": "2026-11-26", "mergedAt": "2026-11-26", "headRefName": "ines/mob-31-welcome-carousel", "reviewDecision": "APPROVED"},
+    {"number": 505, "title": "Progress checklist", "url": "https://github.com/harbor-labs/harbor-mobile/pull/505", "author": "kasante", "state": "open", "updatedAt": "2026-11-20", "mergedAt": null, "headRefName": "kofi/mob-35-progress-checklist", "reviewDecision": "CHANGES_REQUESTED"},
+    {"number": 510, "title": "SSO sign-up against the IdP sandbox", "url": "https://github.com/harbor-labs/harbor-mobile/pull/510", "author": "ravim", "state": "open", "updatedAt": "2026-12-01", "mergedAt": null, "headRefName": "ravi/mob-33-sso-signup", "reviewDecision": "REVIEW_REQUIRED"},
+    {"number": 512, "title": "MOB-38 email verification step", "url": "https://github.com/harbor-labs/harbor-mobile/pull/512", "author": "iduarte", "state": "open", "updatedAt": "2026-12-01", "mergedAt": null, "headRefName": "ines/mob-38-email-verification", "reviewDecision": null}
+  ]
+}

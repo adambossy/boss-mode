@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: first-report-workstream-and-people
+expected_outcome: |
+  A first status report for Invoice Export, window 2026-11-25 to 2026-12-02, with one section per person. HB-201 and PR #412 are one shipped item for Priya. PR #418 is in flight for Tomás. HB-203 is blocked on customer bucket access. HB-204 and PR #409 are stale for Sam. PR #420 is shipped for Wen without a ticket. Dana Kim has no evidence and says so. Auth Hardening work, the offsite page and the unstarted HB-205 and HB-210 stay out. Every item links to its source.
+context:
+  scaffold_script: place-files.sh

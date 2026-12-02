@@ -1,0 +1,17 @@
+{
+  "repo": "harbor-labs/harbor-app",
+  "exported_at": "2026-12-02T09:00:00Z",
+  "users": [
+    {"login": "priyan", "name": "Priya Natarajan", "email": "priya@harbor.example"},
+    {"login": "tomr", "name": null, "email": "tomas@harbor.example"},
+    {"login": "wenli-dev", "name": "Wen Li", "email": null},
+    {"login": "sokafor", "name": "Sam O.", "email": "sam@harbor.example"}
+  ],
+  "pull_requests": [
+    {"number": 412, "title": "HB-201 CSV column mapping for invoice export", "url": "https://github.com/harbor-labs/harbor-app/pull/412", "author": "priyan", "state": "merged", "createdAt": "2026-11-20", "updatedAt": "2026-11-27", "mergedAt": "2026-11-27", "headRefName": "priya/hb-201-csv-column-mapping", "reviewDecision": "APPROVED", "isDraft": false},
+    {"number": 415, "title": "Fix login redirect loop on expired sessions", "url": "https://github.com/harbor-labs/harbor-app/pull/415", "author": "priyan", "state": "merged", "createdAt": "2026-11-24", "updatedAt": "2026-11-26", "mergedAt": "2026-11-26", "headRefName": "priya/hb-150-login-redirect-loop", "reviewDecision": "APPROVED", "isDraft": false},
+    {"number": 418, "title": "PDF invoice layout", "url": "https://github.com/harbor-labs/harbor-app/pull/418", "author": "tomr", "state": "open", "createdAt": "2026-11-29", "updatedAt": "2026-12-01", "mergedAt": null, "headRefName": "tomas/hb-202-pdf-invoice-layout", "reviewDecision": "REVIEW_REQUIRED", "isDraft": false},
+    {"number": 420, "title": "Use UTC in invoice export filenames", "url": "https://github.com/harbor-labs/harbor-app/pull/420", "author": "wenli-dev", "state": "merged", "createdAt": "2026-11-28", "updatedAt": "2026-11-29", "mergedAt": "2026-11-29", "headRefName": "wen/export-filename-utc", "reviewDecision": "APPROVED", "isDraft": false, "files": ["app/exports/filenames.py", "tests/exports/test_filenames.py"]},
+    {"number": 409, "title": "Scheduled exports scaffolding", "url": "https://github.com/harbor-labs/harbor-app/pull/409", "author": "sokafor", "state": "open", "createdAt": "2026-11-11", "updatedAt": "2026-11-13", "mergedAt": null, "headRefName": "sam/hb-204-scheduled-exports", "reviewDecision": null, "isDraft": true}
+  ]
+}

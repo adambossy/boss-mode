@@ -1,0 +1,19 @@
+{
+  "workspace": "harbor",
+  "exported_at": "2026-12-02T09:00:00Z",
+  "note": "Messages from the last 14 days in channels the exporting user belongs to.",
+  "users": [
+    {"id": "U01PRIYA", "name": "Priya Natarajan", "handle": "priya"},
+    {"id": "U02TOMAS", "name": "Tomás Ruiz", "handle": "tomas"},
+    {"id": "U03WEN", "name": "Wen Li", "handle": "wen"},
+    {"id": "U04SAM", "name": "Sam Okafor", "handle": "sam"},
+    {"id": "U05DANA", "name": "Dana Kim", "handle": "dana"}
+  ],
+  "messages": [
+    {"channel": "#invoice-export", "user": "U01PRIYA", "ts": "2026-11-27T16:10:00Z", "permalink": "https://harbor.slack.com/archives/C0INVEXP/p1764259800", "text": "CSV column mapping (HB-201) is merged and live behind the export_csv_mapping flag."},
+    {"channel": "#invoice-export", "user": "U03WEN", "ts": "2026-11-30T11:02:00Z", "permalink": "https://harbor.slack.com/archives/C0INVEXP/p1764500520", "text": "HB-203 is waiting on Brightline to give us write access to their bucket. I asked on Thursday and have not heard back."},
+    {"channel": "#invoice-export", "user": "U02TOMAS", "ts": "2026-12-01T15:40:00Z", "permalink": "https://harbor.slack.com/archives/C0INVEXP/p1764603600", "text": "PDF layout PR is up (#418). Needs a reviewer who knows the template engine."},
+    {"channel": "#general", "user": "U05DANA", "ts": "2026-11-28T09:00:00Z", "permalink": "https://harbor.slack.com/archives/C0GENERAL/p1764320400", "text": "Reminder: offsite RSVPs are due Friday."},
+    {"channel": "#auth", "user": "U01PRIYA", "ts": "2026-11-26T18:00:00Z", "permalink": "https://harbor.slack.com/archives/C0AUTH/p1764180000", "text": "Redirect loop fix (HB-150) is deployed."}
+  ]
+}

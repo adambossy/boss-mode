@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: changes-since-last-report
+expected_outcome: |
+  A Mobile Onboarding report for 2026-11-24 to 2026-12-02 that diffs against the 2026-11-24 report: MOB-31 shipped, MOB-33's blocker cleared, MOB-34 left the report because it was canceled, MOB-35 went stale, MOB-38 is new, and MOB-39 is newly blocked on the data team. It covers Ines, Ravi and Kofi without asking who to include, says Notion was unreachable and why, and is saved as .scratch/status-reports/mobile-onboarding/2026-12-02.md.
+context:
+  scaffold_script: place-files.sh
