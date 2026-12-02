@@ -1,0 +1,42 @@
+#!/usr/bin/env python3
+"""Run skill-creator's eval viewer with .md outputs rendered as markdown.
+
+Usage: review.py <skill-creator dir> <generate_review.py args...>
+"""
+import sys
+from pathlib import Path
+
+viewer_dir = Path(sys.argv.pop(1)) / "eval-viewer"
+sys.path.insert(0, str(viewer_dir))
+import generate_review as gr  # noqa: E402
+
+# Swaps each .md output's <pre> for sanitized HTML, including outputs the viewer
+# draws later when the reviewer moves between runs.
+RENDER = """
+<script src="https://cdnjs.cloudflare.com/ajax/libs/marked/12.0.2/marked.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/dompurify/3.1.6/purify.min.js"></script>
+<style>
+  .md-render { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; font-size: 0.875rem; line-height: 1.55; }
+  .md-render code { font-size: 0.8125rem; background: rgba(127,127,127,0.12); padding: 0.1rem 0.3rem; border-radius: 3px; }
+  .md-render h1 { font-size: 1.3rem; } .md-render h2 { font-size: 1.1rem; } .md-render h3 { font-size: 1rem; }
+</style>
+<script>
+  function renderMarkdown() {
+    document.querySelectorAll(".output-file").forEach((f) => {
+      const name = f.querySelector(".output-file-header span")?.textContent || "";
+      const pre = f.querySelector(".output-file-content > pre");
+      if (!name.endsWith(".md") || !pre) return;
+      const div = document.createElement("div");
+      div.className = "md-render";
+      div.innerHTML = DOMPurify.sanitize(marked.parse(pre.textContent));
+      pre.replaceWith(div);
+    });
+  }
+  new MutationObserver(renderMarkdown).observe(document.body, { childList: true, subtree: true });
+  renderMarkdown();
+</script>
+</body>"""
+
+_generate_html = gr.generate_html
+gr.generate_html = lambda *a, **k: _generate_html(*a, **k).replace("</body>", RENDER, 1)
+gr.main()
