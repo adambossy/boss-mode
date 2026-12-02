@@ -84,6 +84,8 @@ Below the tables, give the exact comment for every row. A group shares one comme
 
 Every update gets a comment, status changes included, so the ticket records why it changed. The comment gives the reason and links the evidence. One line is the goal, for example: "#123 merged on Nov 3 and adds the export button." Add a second sentence only for what is left or what did not ship.
 
+If the config file has a `Comment suffix:` line, or the user's request names a suffix, end every comment with it, after a space.
+
 ## 6. Apply the approved rows
 
 The tracker is shared state, so apply only the rows the user approved, using the config file's operations. Post each row's comment first, then change its status. If the user approves a row but declines its comment, ask once whether to change the status without a record, since the comment is the only record of why it changed.
