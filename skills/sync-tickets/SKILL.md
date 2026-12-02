@@ -10,7 +10,7 @@ metadata:
 
 A run is done when every open ticket for this repo is accounted for in the final report, by its own row or a group's count, and each approved update is applied in the tracker.
 
-Write every table cell and tracker comment by pstack's `technical-writing` skill: read its `SKILL.md` before you write the first one.
+Write every table cell and tracker comment by pstack's `technical-writing` skill, and lay out the proposal and the report by the `report-layout` skill. Read both `SKILL.md` files before you write the first line. The columns given below are fixed; `report-layout` governs the cells, the link labels and the prose around the tables.
 
 ## 1. Read the tracker config
 
