@@ -10,7 +10,7 @@ metadata:
 
 A run is done when every open ticket for this repo is accounted for in the final report, by its own row or a group's count, and each approved update is applied in the tracker.
 
-Write every table cell and tracker comment by pstack's `technical-writing` skill, and lay out the proposal and the report by the `report-layout` skill. Read both `SKILL.md` files before you write the first line. The columns given below are fixed; `report-layout` governs the cells, the link labels and the prose around the tables.
+Write every table cell and tracker comment by pstack's `technical-writing` skill (`/pstack:technical-writing`), and lay out the proposal and the report by the `report-layout` skill. Read both `SKILL.md` files before you write the first line. The columns given below are fixed; `report-layout` governs the cells, the link labels and the prose around the tables.
 
 ## 1. Read the tracker config
 
@@ -80,11 +80,13 @@ With more, give a row only to tickets whose proposed update is not No change, an
 
 Save each group's ticket list to `.scratch/sync-tickets/<date>-<group>.md`, and link the file from its row, so the user can check which tickets a group holds.
 
-Below the tables, give the exact text of each comment you will post. A group shares one comment. Ask the user which rows to apply.
+Below the tables, give the exact comment for every row. A group shares one comment. Ask the user which rows to apply.
+
+Every update gets a comment, status changes included, so the ticket records why it changed. The comment gives the reason and links the evidence. One line is the goal, for example: "#123 merged on Nov 3 and adds the export button." Add a second sentence only for what is left or what did not ship.
 
 ## 6. Apply the approved rows
 
-The tracker is shared state, so apply only the rows the user approved, using the config file's operations. Each Done, Stale and Duplicate row gets its comment, with the evidence link, before any status change.
+The tracker is shared state, so apply only the rows the user approved, using the config file's operations. Post each row's comment first, then change its status. If the user approves a row but declines its comment, ask once whether to change the status without a record, since the comment is the only record of why it changed.
 
 Then set the `Last ticket sync:` line for this scope in `docs/agents/issue-tracker.md` to today's date, the default branch's short commit hash, and the scope, such as `Last ticket sync: 2026-12-02 a1b2c3d (label Mobile, projects Mobile*)`. Keep one line per scope.
 
