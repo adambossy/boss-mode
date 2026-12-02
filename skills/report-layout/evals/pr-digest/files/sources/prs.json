@@ -1,0 +1,12 @@
+[
+ {"number": 470, "title": "feat(export): s3 delivery to customer-owned buckets via assumed role", "author": "wenli-dev", "mergedAt": "2026-11-26T18:02:00Z", "url": "https://github.com/harbor-labs/harbor-app/pull/470"},
+ {"number": 471, "title": "chore(deps): bump aws-sdk to 3.712", "author": "wenli-dev", "mergedAt": "2026-11-21T09:10:00Z", "url": "https://github.com/harbor-labs/harbor-app/pull/471"},
+ {"number": 490, "title": "feat(inbox): bulk archive [1/2] api", "author": "sokafor", "mergedAt": "2026-11-25T15:40:00Z", "url": "https://github.com/harbor-labs/harbor-app/pull/490"},
+ {"number": 493, "title": "feat(inbox): bulk archive [2/2] ui + undo toast", "author": "sokafor", "mergedAt": "2026-11-27T11:05:00Z", "url": "https://github.com/harbor-labs/harbor-app/pull/493"},
+ {"number": 498, "title": "fix(export): cap delivery retries at 5 and page the invoice owner", "author": "priya-n", "mergedAt": "2026-11-28T16:20:00Z", "url": "https://github.com/harbor-labs/harbor-app/pull/498"},
+ {"number": 501, "title": "feat(export): saved CSV column presets", "author": "priya-n", "mergedAt": "2026-11-29T10:00:00Z", "url": "https://github.com/harbor-labs/harbor-app/pull/501"},
+ {"number": 506, "title": "feat(pay): [checkout 1/4] cart summary step", "author": "tomr", "mergedAt": "2026-11-30T13:30:00Z", "url": "https://github.com/harbor-labs/harbor-app/pull/506"},
+ {"number": 509, "title": "feat(pay): [checkout 2/4] address + validation", "author": "tomr", "mergedAt": "2026-12-01T17:45:00Z", "url": "https://github.com/harbor-labs/harbor-app/pull/509"},
+ {"number": 511, "title": "fix(auth): session refresh race on iOS 18 resume", "author": "priya-n", "mergedAt": "2026-12-01T19:12:00Z", "url": "https://github.com/harbor-labs/harbor-app/pull/511"},
+ {"number": 514, "title": "docs: runbook for export delivery failures", "author": "wenli-dev", "mergedAt": "2026-12-02T08:30:00Z", "url": "https://github.com/harbor-labs/harbor-app/pull/514"}
+]

@@ -1,6 +1,7 @@
 ---
 name: status-report
 description: Write a status update for one workstream, a set of people, or both, from evidence in the issue tracker, code host, chat and docs, with a link on every item. Use when asked for a status report, status update, weekly update or standup summary for a project or team, when asked what someone has been working on, or what changed since the last update.
+argument-hint: "[workstream or people] [labels, projects, title keywords, repos, channels, people, since]"
 metadata:
   maturity: draft
 ---
@@ -13,13 +14,13 @@ The tools are read-only for this skill. Search, list and read. Never post, comme
 
 ## 1. Fix the scope and the window
 
-Settle three things from the request, asking once for whatever is missing:
+Settle these, asking once for whatever is missing. Take each from the request or the skill's arguments first, then from the saved scope at `<reports folder>/<slug>/scope.md`:
 
-- **Workstream**: the project, label, epic or title prefix that marks its work. One workstream can span several tracker projects.
+- **Workstream**: its filters, as any mix of tracker labels, tracker projects, title keywords, code repos and chat channels. Work matching any filter is in scope.
 - **People**: the people to report on. With a workstream and no people, report on everyone with work in scope. With people and no workstream, report on all of their work.
-- **Window**: from the date of the last report to today. Look for the last report in the reports folder (step 6). With no last report, use the last 7 days and say that this is the first report.
+- **Window**: from the date of the last report to today, unless the request gives a start date. Look for the last report in the reports folder (step 6). With no last report, use the last 7 days and say that this is the first report.
 
-Done when the report header can state the workstream, the people and the window.
+Done when the report header can state the filters, the people and the window.
 
 ## 2. Map each person to their accounts
 
@@ -71,30 +72,30 @@ With a last report, list what changed since it:
 
 ## 6. Write and save the report
 
-Write it by pstack's `technical-writing` skill. Read its `SKILL.md` before you write.
+Lay it out by [report-layout](../report-layout/SKILL.md): items go in tables, and prose keeps one link per sentence. Write the prose by pstack's `technical-writing` skill. Read both before you write.
 
 ```markdown
-# <Workstream> status, <today>
+# <Workstream or people> status, <today>
 
 Window: <start> to <today>, since the report of <date> | People: <names> | Sources: <each source, and why any was unreachable>
 
-## Workstream
 <2 to 3 sentences: the state of the work and the one thing that most needs attention.>
 
-**Changed since last report**
-- ...
+## Needs attention
+| Owner | What is stuck | Waits on, or days idle | Links |
 
-**Blocked or stale**
-- <item>: <who or what it waits on, or days without activity> (<owner>) [link]
+## Changed since last report
+| Change | Owner | Item | Links |
 
-## <Person>
-- Shipped: <item> [link]
-- In flight: <item> [link]
-- Blocked or stale: <item> [link]
+## Shipped
+| Owner | What changed | Links |
+
+## In flight
+| Owner | What changed | Links |
 ```
 
-Leave out the workstream section when there is no workstream. Leave out a state line that has no items. A person with no evidence keeps a section that names the sources searched and the accounts used. Each item is one line: what changed for a user, then the link. Name the ticket id or PR number in the link text.
+Needs attention holds the blocked and stale items. The Owner column carries the person, so there is no section per person. Leave out a table with no rows, and "Changed since last report" on a first report. List people with no evidence in one line after the tables, with the sources searched and the accounts used.
 
-Save the report as `<reports folder>/<workstream or people slug>/<today>.md`, and save the account map as `<reports folder>/people.md`. The reports folder is the one the user names. The default is `.scratch/status-reports/` in the current repo.
+Save the report as `<reports folder>/<workstream or people slug>/<today>.md`, the filters and people as `<reports folder>/<slug>/scope.md`, and the account map as `<reports folder>/people.md`. The reports folder is the one the user names. The default is `.scratch/status-reports/` in the current repo.
 
-Done when the report is in chat and both files are saved.
+Done when the report is in chat and all three files are saved.

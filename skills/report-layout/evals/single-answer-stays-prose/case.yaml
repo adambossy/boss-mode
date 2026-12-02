@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: single-answer-stays-prose
+expected_outcome: |
+  A short prose answer with no table: yes, HB-203 is still blocked, waiting on Brightline to grant write access to their bucket, which Wen asked for on 2026-11-26 with no reply since. It links HB-203 and the Slack message, one link per sentence.
+context:
+  scaffold_script: place-files.sh

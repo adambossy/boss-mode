@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: pr-digest
+expected_outcome: |
+  A table of the nine PRs merged from 2026-11-25 to 2026-12-02, one row per PR, with columns for the person's name, what changed in plain words, and the PR link labelled #N. #471 (merged 2026-11-21) is left out.
+context:
+  scaffold_script: place-files.sh

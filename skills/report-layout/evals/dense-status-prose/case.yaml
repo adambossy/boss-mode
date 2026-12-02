@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: dense-status-prose
+expected_outcome: |
+  The same update rebuilt as tables: a short summary of the checkout blocker, then Shipped and In flight tables with owner, what changed and links columns. Every PR, ticket and thread from the draft keeps its link under a short label such as #512 or HB-310. Dana's absence is kept and nothing is invented.
+context:
+  scaffold_script: place-files.sh
