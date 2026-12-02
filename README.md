@@ -6,6 +6,7 @@ A personal library of agent skills. It sits on top of four libraries installed w
 
 | Skill | Maturity | What it does |
 | --- | --- | --- |
+| [priority-tickets](skills/priority-tickets/SKILL.md) | draft | Lists the highest-priority open tickets in a scope you pass in, grouped by urgency and progress |
 | [write-skill](skills/write-skill/SKILL.md) | draft | Writes or tightens a skill, proves it on reviewed examples, and records how far it has been tested |
 
 ## Maturity
