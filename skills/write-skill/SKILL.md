@@ -50,7 +50,11 @@ Then reread sentence by sentence and cut:
 
 Run Anthropic's `skill-creator` skill for the mechanics: 2 to 3 realistic prompts saved as case folders under `evals/`, each run with and without the skill, then its review viewer so the user reads every output and leaves feedback. Its writing guide is replaced by section 2.
 
-The outputs are what the skill produces. When it writes or changes files, save each of those files in full as a run output, and grade the files rather than the agent's closing reply. Lay out each case for review in three columns: what the run started from, the result with the skill, and the result without it. Add this view to skill-creator's viewer, which shows one run per page.
+The outputs are what the skill produces. When it writes or changes files, grade those files rather than the agent's closing reply, and collect them with the scripts beside this skill:
+
+1. Commit the case folders, so HEAD of the branch holding the skill under eval has the starting files.
+2. After each run, `python3 scripts/changes.py <case dir> <run dir> <iteration>/<case>/<configuration>/outputs` saves every file the run added or changed, compared with the case's `files/` at that HEAD.
+3. Open the viewer with `python3 scripts/review.py <skill-creator dir> <workspace> <generate_review.py args>` in place of skill-creator's `generate_review.py`. It shows each file as its own output, and a Compare tab lays out each case as what the run started from, the result with the skill, and the result without it.
 
 Revise from the feedback, fixing the cause in a way that holds beyond these examples. Repeat until the user approves every output or a round changes nothing.
 
