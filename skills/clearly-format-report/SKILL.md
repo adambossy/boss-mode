@@ -1,11 +1,11 @@
 ---
-name: report-layout
+name: clearly-format-report
 description: Lay out a report, digest or update that lists many items, each with an owner, a link, a state or a description, as tables, short fields and bullets instead of linked prose. Use when writing a status report, standup or weekly summary, a list of PRs, tickets or incidents, a changelog or release digest, or any reply that would put two or more links in one sentence or bullet.
 metadata:
   maturity: draft
 ---
 
-# Report layout
+# Clearly format report
 
 A reader scans a report for one fact at a time: whose work, which PR, what state, what window. Every fact needs a place the eye can land on by itself. A run is done when items sit in tables, fields sit on their own lines, and everything else is short bullets.
 
