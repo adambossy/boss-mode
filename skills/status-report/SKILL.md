@@ -72,7 +72,7 @@ With a last report, list what changed since it:
 
 ## 6. Write and save the report
 
-Lay it out by [pretty-print-report](../pretty-print-report/SKILL.md): items in tables, fields on their own lines, everything else in one-sentence bullets. Read it and pstack's `technical-writing` skill before you write.
+Lay it out by [pretty-print-report](../pretty-print-report/SKILL.md): items in tables, fields on their own lines, everything else in one-sentence bullets. Read it before you write. Invoke `/pstack:technical-writing` for the words if it is available; otherwise follow the fallback that pretty-print-report gives.
 
 ```markdown
 # <Workstream or people> status, <today>
