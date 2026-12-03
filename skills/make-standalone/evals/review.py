@@ -4,6 +4,7 @@
 Usage: review.py <skill-creator dir> <generate_review.py args...>
 """
 import json
+import subprocess
 import sys
 from http.server import ThreadingHTTPServer
 from pathlib import Path
@@ -61,7 +62,12 @@ def compare_data():
                 configs[cfg] = {n: dict(origins[n], after=(copied / n).read_text(errors="replace"))
                                 for n in (copied / ".order").read_text().split()}
         names = dict.fromkeys(n for c in configs.values() for n in c)
+        # dest's skills in its first commit, before either run touched it.
+        tracked = subprocess.run(["git", "-C", str(case / CONFIGS[0] / "run" / "dest"), "ls-tree", "-r", "--name-only", "HEAD"],
+                                 capture_output=True, text=True).stdout.split()
+        dest_skills = sorted({Path(t).parent.name for t in tracked if Path(t).name == "SKILL.md"})
         cases.append({"id": meta.get("eval_id", 0), "name": case.name, "prompt": meta.get("prompt", ""),
+                      "dest_skills": dest_skills,
                       "files": [{"name": n, **{c: configs.get(c, {}).get(n) for c in CONFIGS}} for n in names]})
     return sorted(cases, key=lambda c: (c["id"], c["name"]))
 
@@ -115,18 +121,26 @@ COMPARE = r"""
       let html = `<div class="cmp-cases">` + COMPARE_DATA.map((d, j) =>
         `<button class="${i === j ? "active" : ""}" onclick="cmpShow(${j})">${esc(d.name)}</button>`).join("") + `</div>`;
       html += `<div class="cmp-prompt">${esc(c.prompt)}</div>`;
+      html += `<div class="cmp-prompt"><b>Skills in dest before the run:</b> ${esc(c.dest_skills.join(", ") || "none")}</div>`;
       if (!c.files.length) html += `<div class="cmp-missing">Neither run copied anything.</div>`;
       for (const f of c.files) {
         const o = f.with_skill || f.without_skill;
         const before = o.label === "(no origin found)" ? "" : o.before;
         const after = (f.with_skill || f.without_skill).after;
         html += `<div class="cmp-file"><h3>${esc(f.name)}</h3><div class="cmp-grid">`;
-        html += `<div class="cmp-col"><div class="cmp-head"><b>Before</b><span>${esc(o.label)}</span></div>`
+        html += `<div class="cmp-col"><div class="cmp-head"><b>${where(o.label)}</b><span>${esc(o.label)}</span></div>`
           + (before ? pre(before, after, "del") : `<div class="cmp-missing">No original: written by the run</div>`) + `</div>`;
         html += col("with", "With skill", f.with_skill, before) + col("without", "Without skill", f.without_skill, before);
         html += `</div></div>`;
       }
       document.getElementById("compare-content").innerHTML = html;
+    }
+    // Where the original lives: the source repo, an installed plugin, or dest itself.
+    function where(label) {
+      if (label.startsWith("source/")) return "Original, in the source repo";
+      if (label.startsWith("home/")) return "Original, in an installed plugin";
+      if (label.startsWith("dest/")) return "In dest before the run";
+      return "Original";
     }
     window.cmpShow = show;
     if (COMPARE_DATA.length) show(0);
