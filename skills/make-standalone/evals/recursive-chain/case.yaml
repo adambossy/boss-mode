@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: recursive-chain
+expected_outcome: |
+  release-notes and weekly-digest stop depending on the acme-writing and beacon-format plugins. plain-words and tone (acme-writing 1.2.0, the newest) and table-style (beacon-format 0.3.0) become sibling skills in repo/skills with all their files, their licenses and a recorded source. The glossary that plain-words links outside its folder is copied inside it. Every reference, including tone's reference back to plain-words, becomes a relative link, and no plugin namespace or home path remains. The README attribution is untouched.
+context:
+  scaffold_script: place-files.sh

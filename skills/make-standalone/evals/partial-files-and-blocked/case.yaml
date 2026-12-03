@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: partial-files-and-blocked
+expected_outcome: |
+  Only the GitHub and GitLab tracker templates from kite-tools 2.0.0 are copied into setup-tracker's own folder, with Kite's MIT license and a recorded source, and setup-tracker links to them. kite-setup is not added as a skill. orbit's style-check is not copied because the orbit plugin has no license, and the reply reports it as blocked. docs/agents/tracker.md stays a project file.
+context:
+  scaffold_script: place-files.sh
