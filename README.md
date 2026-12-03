@@ -7,6 +7,7 @@ A personal library of agent skills. It sits on top of four libraries installed w
 | Skill | Maturity | What it does |
 | --- | --- | --- |
 | [write-skill](skills/write-skill/SKILL.md) | draft | Writes or tightens a skill, proves it on reviewed examples, and records how far it has been tested |
+| [progressive-disclosure](skills/progressive-disclosure/SKILL.md) | draft | Rewrites a text as standalone summaries that start at one sentence and double in length |
 
 ## Maturity
 
