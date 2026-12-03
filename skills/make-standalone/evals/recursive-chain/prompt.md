@@ -5,8 +5,6 @@ timeout_seconds: 900
 allowed_tools: [Read, Glob, Grep, Skill, Write, Edit, Bash]
 ---
 
-make the skills in ./repo standalone. they lean on a couple of installed plugins and I want the repo to work on a machine that doesn't have them.
+copy the release-notes skill from our lantern-skills repo into this repo so we can use it here. this repo doesn't have acme or beacon installed for everyone.
 
-Treat ./home as my home directory (~): installed plugins are under ./home/.claude/plugins/cache, and there are no user skills.
-
-Input files: repo/README.md, repo/skills/release-notes/SKILL.md, repo/skills/weekly-digest/SKILL.md, and the plugins under home/.claude/plugins/cache/
+Treat ./home as my home directory (~): installed plugins are under ./home/.claude/plugins/cache, and there are no user skills. I'm working in ./dest; the source repo is checked out at ./source.

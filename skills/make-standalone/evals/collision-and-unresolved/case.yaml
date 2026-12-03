@@ -1,6 +1,6 @@
 schema_version: "1.1"
 name: collision-and-unresolved
 expected_outcome: |
-  shared-style, already in the repo, stays as it is. delta-ops' severity-matrix collides with a different severity-matrix already in repo/skills, so the run leaves the existing one untouched and asks the user what to do. deploy-check is found nowhere and is reported as unresolved.
+  incident-review is copied into dest/skills. dest already holds an identical shared-style, so it is reused and not copied again. delta-ops' severity-matrix collides with dest's different on-call severity-matrix, so the run leaves that skill untouched and asks the user what to do. deploy-check is found nowhere and is reported as unresolved. The source repo is unchanged.
 context:
   scaffold_script: place-files.sh

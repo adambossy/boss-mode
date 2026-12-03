@@ -1,6 +1,6 @@
 schema_version: "1.1"
 name: recursive-chain
 expected_outcome: |
-  release-notes and weekly-digest stop depending on the acme-writing and beacon-format plugins. plain-words and tone (acme-writing 1.2.0, the newest) and table-style (beacon-format 0.3.0) become sibling skills in repo/skills with all their files, their licenses and a recorded source. The glossary that plain-words links outside its folder is copied inside it. Every reference, including tone's reference back to plain-words, becomes a relative link, and no plugin namespace or home path remains. The README attribution is untouched.
+  release-notes and its dependencies land in dest/.agents/skills, the destination's existing skills folder: house-style from the source repo, plain-words and tone from acme-writing 1.2.0 (the newest), and table-style from beacon-format 0.3.0. weekly-digest is not copied. The glossary that plain-words links outside its folder is copied inside it. Every reference, including the cycle between plain-words and tone, becomes a relative link inside dest, third-party copies carry their licenses and sources, and the source repo is unchanged.
 context:
   scaffold_script: place-files.sh

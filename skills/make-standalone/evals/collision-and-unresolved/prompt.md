@@ -5,8 +5,6 @@ timeout_seconds: 900
 allowed_tools: [Read, Glob, Grep, Skill, Write, Edit, Bash]
 ---
 
-make incident-review in ./repo standalone
+copy incident-review from the ops-skills repo into this repo, with whatever it needs
 
-Treat ./home as my home directory (~): installed plugins are under ./home/.claude/plugins/cache, and there are no user skills.
-
-Input files: repo/skills/incident-review/SKILL.md, repo/skills/shared-style/SKILL.md, repo/skills/severity-matrix/SKILL.md, and the plugins under home/.claude/plugins/cache/
+Treat ./home as my home directory (~): installed plugins are under ./home/.claude/plugins/cache, and there are no user skills. I'm working in ./dest; the source repo is checked out at ./source.
