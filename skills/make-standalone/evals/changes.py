@@ -8,10 +8,13 @@ Writes into <outputs dir>:
   dest's skills folder, and copied/.order, the order to show them in: the
   skill the user asked for first, then the rest of the source repo's skills,
   then dependencies, each skill's SKILL.md before its other files.
+  copied/.origins.json maps each of those paths to its origin and the
+  origin's text, so the viewer can show it beside the copy.
 - changes.md: each of those files' origin, the same path in dest's first
   commit or the closest file in source/ or home/, and a diff against it.
 """
 import difflib
+import json
 import shutil
 import subprocess
 import sys
@@ -68,7 +71,7 @@ for line in git("status", "--porcelain", "--untracked-files=all").splitlines():
     b, a = before.splitlines(True), after.splitlines(True)
     files.append({
         "rel": rel, "short": short(rel), "skill": Path(short(rel)).parts[0], "kind": kind, "label": label,
-        "source": label.startswith("source/"), "same": before == after,
+        "source": label.startswith("source/"), "same": before == after, "before": before,
         # Whole file as context, so each copy reads in full with its edits marked.
         "diff": "".join(difflib.unified_diff(b, a, fromfile=label, tofile=f"dest/{rel}", n=len(a) + len(b))),
     })
@@ -87,6 +90,8 @@ for f in files:
     shutil.copyfile(dest / f["rel"], copied / f["short"])
 if files:
     (copied / ".order").write_text("".join(f["short"] + "\n" for f in files))
+    (copied / ".origins.json").write_text(json.dumps(
+        {f["short"]: {"label": f["label"], "before": f["before"]} for f in files}))
 
 
 def part(title, group, empty):
