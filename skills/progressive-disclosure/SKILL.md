@@ -28,6 +28,8 @@ Write four sections unless the user asks for a different number. Section 1 is wh
 
 Head each extra section `## In more detail`. The source is the text to summarize, without the user's request. Write fewer sections when the source is short: stop before any section that, at twice the length of the one before it, would be more than two-thirds as long as the source, because a summary that long nearly repeats it.
 
+If the user asks for only some sections, size them as if every section were written, and output only the ones asked for.
+
 Above the sections, write one `#` title that states the source's main point.
 
 Done when the number of sections is set.
