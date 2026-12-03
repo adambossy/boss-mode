@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: urgent-label-in-team
+expected_outcome: |
+  Only open Urgent tickets with the Production Bug label in the Tech team, one table row each with a link, or a plain statement that there are none.
