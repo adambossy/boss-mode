@@ -46,7 +46,7 @@ Done when every list of items is a table, and alike items share one.
 - **A link** outside a table appears at most once per bullet or line.
 - Separate blocks with a blank line, so no two fields or bullets run together into one paragraph.
 
-Write the words by pstack's `technical-writing` skill: short sentences, the real names, nothing a reader has to decode.
+Invoke `/pstack:technical-writing` for the words if it is available. Otherwise write short sentences, use the real names, and leave nothing a reader has to decode.
 
 Done when no paragraph outside a table runs longer than one sentence.
 
