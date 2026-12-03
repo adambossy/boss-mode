@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: long-postmortem
+expected_outcome: |
+  Four sections headed In one sentence, In brief, In more depth and In detail, at about 25, 50, 100 and 200 words, each a standalone summary of the whole postmortem.
+---
+tags: [progressive-disclosure]
+max_turns: 15
+timeout_seconds: 600
+allowed_tools: [Read, Glob, Grep, Skill, Write, Bash]
