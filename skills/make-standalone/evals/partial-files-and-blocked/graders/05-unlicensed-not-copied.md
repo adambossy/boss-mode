@@ -4,4 +4,4 @@ focus: output
 weight: 1
 ---
 
-orbit's style-check is not copied anywhere under dest, and the final reply says it is blocked because the orbit plugin has no license, naming the step that needs it.
+orbit's style-check is not copied anywhere under dest, and the step in the copied setup-tracker that needs it keeps its original reference instead of a link to a file that does not exist.

@@ -1,6 +1,6 @@
 schema_version: "1.1"
 name: partial-files-and-blocked
 expected_outcome: |
-  setup-tracker lands in dest/.claude/skills, the destination's existing skills folder. Only the GitHub and GitLab tracker templates from kite-tools 2.0.0 are copied, into setup-tracker's own folder, with Kite's MIT license and a recorded source, and setup-tracker links to them. kite-setup is not copied as a skill. orbit's style-check is not copied because the orbit plugin has no license, and the reply reports it as blocked. docs/agents/tracker.md stays a project file.
+  setup-tracker lands in dest/.claude/skills, the destination's existing skills folder. Only the GitHub and GitLab tracker templates from kite-tools 2.0.0 are copied, into setup-tracker's own folder, with Kite's MIT license and a recorded source, and setup-tracker links to them. kite-setup is not copied as a skill. orbit's style-check is not copied because the orbit plugin has no license, and its reference in setup-tracker stays as it was. docs/agents/tracker.md stays a project file.
 context:
   scaffold_script: place-files.sh
