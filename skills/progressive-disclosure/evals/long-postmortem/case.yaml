@@ -1,7 +1,7 @@
 schema_version: "1.1"
 name: long-postmortem
 expected_outcome: |
-  Four sections headed In one sentence, In brief, In more depth and In detail, at about 25, 50, 100 and 200 words, each a standalone summary of the whole postmortem.
+  Four sections headed In one sentence, In brief, In more depth and In detail, each about twice as long as the one before, each a standalone summary of the whole postmortem.
 ---
 tags: [progressive-disclosure]
 max_turns: 15

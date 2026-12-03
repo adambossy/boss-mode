@@ -4,4 +4,4 @@ focus: outcome
 weight: 1
 ---
 
-summary.md has fewer than four sections, and no section is longer than the source note
+summary.md has exactly two sections, In one sentence and In brief, and neither is more than two-thirds as long as the source note

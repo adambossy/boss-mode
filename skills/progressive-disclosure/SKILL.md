@@ -17,26 +17,26 @@ Done when every fact a reader would act on has a rank.
 
 ## 2. Set the length of each section
 
-Write four sections unless the user asks for a different number. Section 1 is one sentence of about 25 words. Each later section is about twice as long as the one before it:
+Write four sections unless the user asks for a different number. Section 1 is what you would say if someone asked what the source is about in passing. Each later section is about twice as long as the one before it, so the sizes scale with section 1:
 
-| Section | Heading | Target words |
-| --- | --- | --- |
-| 1 | `## In one sentence` | ~25 |
-| 2 | `## In brief` | ~50 |
-| 3 | `## In more depth` | ~100 |
-| 4 | `## In detail` | ~200 |
+| Section | Heading |
+| --- | --- |
+| 1 | `## In one sentence` |
+| 2 | `## In brief` |
+| 3 | `## In more depth` |
+| 4 | `## In detail` |
 
-Double the target again for each extra section, headed `## At ~N words`. The source is the text to summarize, without the user's request. Drop sections from the end until the last target is shorter than the source, because a summary as long as its source adds nothing.
+Head each extra section `## In more detail`. The source is the text to summarize, without the user's request. Write fewer sections when the source is short: stop before any section that, at twice the length of the one before it, would be more than two-thirds as long as the source, because a summary that long nearly repeats it.
 
 Above the sections, write one `#` title that states the source's main point.
 
-Done when every section has a heading and a target.
+Done when the number of sections is set.
 
 ## 3. Write each section as a complete summary
 
 Write each section from scratch, not as a continuation of the one above it:
 
-- Section 1 states the top-ranked fact as one sentence that most accurately sums up the whole source.
+- Section 1 is what you would say if someone asked what the source is about in passing. It sums up the whole source as accurately as it can.
 - Each later section covers everything the earlier sections said, then adds the next facts in rank order until it reaches its target, leaving out the lower-ranked rest.
 - Reword earlier facts to fit the new length rather than pasting in an earlier section's sentences.
 - A later section can state an earlier fact more precisely. It never contradicts one.
@@ -50,8 +50,8 @@ Done when every section draft exists.
 
 Count the words of each section body, leaving out its heading and markdown syntax such as table pipes and bullet markers, and confirm:
 
-- Each section is within 25% of its target.
-- Section 1 is one sentence.
+- Section 1 is what you would say if someone asked what the source is about in passing.
+- Each later section is 1.5 to 2.5 times as long as the one before it.
 - Each section makes sense to a reader who skips every other section.
 - No section contradicts another, and none states a fact the source does not support.
 

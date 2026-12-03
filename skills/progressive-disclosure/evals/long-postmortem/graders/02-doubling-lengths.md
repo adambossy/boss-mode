@@ -4,4 +4,4 @@ focus: outcome
 weight: 1
 ---
 
-Each section of summary.md is within 25% of 25, 50, 100 and 200 words respectively, and the first section is a single sentence
+The first section of summary.md is a single sentence a person could say in passing, and each later section is 1.5 to 2.5 times as long as the one before it

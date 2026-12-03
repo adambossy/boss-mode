@@ -1,7 +1,7 @@
 schema_version: "1.1"
 name: short-note
 expected_outcome: |
-  Two sections, In one sentence and In brief, because the ~100-word section would be as long as the ~90-word note.
+  Two sections, In one sentence and In brief, because a third section would be more than two-thirds as long as the ~90-word note.
 ---
 tags: [progressive-disclosure]
 max_turns: 15
