@@ -14,7 +14,7 @@ The tracker is read-only for this skill. Search, list and read. Never assign, co
 
 ## 1. List the candidates
 
-Use the tracker named in `docs/agents/issue-tracker.md` if the repo has one, otherwise the tracker the user's tools reach (in Linear, `assignee: "me"`). List open tickets that are:
+Use the tracker named in `.scratch/agents/issue-tracker.md` if the repo has one, otherwise the tracker the user's tools reach (in Linear, `assignee: "me"`). List open tickets that are:
 
 - assigned to the user, or
 - unassigned, in the user's teams, or in the scope the user gave.

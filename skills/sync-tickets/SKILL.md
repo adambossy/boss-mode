@@ -14,13 +14,13 @@ Write every table cell and tracker comment by pstack's `technical-writing` skill
 
 ## 1. Read the tracker config
 
-Read `docs/agents/issue-tracker.md`. Matt Pocock's skills share this file, so keep its format. Its operations (list, comment, close, change status) are the only way you touch the tracker.
+Read `.scratch/agents/issue-tracker.md`. Its operations (list, comment, close, change status) are the only way you touch the tracker.
 
 If the file is missing, set it up, then continue:
 
-1. Pick a default. A `.scratch/` folder means local markdown. Otherwise, a GitHub or GitLab remote means that host.
+1. Pick a default. Ticket files in `.scratch/` mean local markdown. Otherwise, a GitHub or GitLab remote means that host.
 2. Ask the user one question: the default, or Linear, or another tracker described in one paragraph.
-3. Write the file. For GitHub, GitLab or local markdown, copy the matching `issue-tracker-*.md` template from Matt's `setup-matt-pocock-skills` skill. For Linear, use [references/linear.md](references/linear.md). For any other tracker, write the user's paragraph as the file.
+3. Write the file. For Linear, use [references/linear.md](references/linear.md). For GitHub, GitLab or local markdown, follow that template's shape with the host's own commands (`gh issue`, `glab issue`, or editing the files). For any other tracker, write the user's paragraph as the file.
 
 Done when the file exists and names how to list, comment on, and close a ticket, and which status means in progress and which means done. If it names no such status, add `in-progress` and `done` to the file and use them.
 
@@ -90,7 +90,7 @@ If the config file has a `Comment suffix:` line, or the user's request names a s
 
 The tracker is shared state, so apply only the rows the user approved, using the config file's operations. Post each row's comment first, then change its status. If the user approves a row but declines its comment, ask once whether to change the status without a record, since the comment is the only record of why it changed.
 
-Then set the `Last ticket sync:` line for this scope in `docs/agents/issue-tracker.md` to today's date, the default branch's short commit hash, and the scope, such as `Last ticket sync: 2026-12-02 a1b2c3d (label Mobile, projects Mobile*)`. Keep one line per scope.
+Then set the `Last ticket sync:` line for this scope in `.scratch/agents/issue-tracker.md` to today's date, the default branch's short commit hash, and the scope, such as `Last ticket sync: 2026-12-02 a1b2c3d (label Mobile, projects Mobile*)`. Keep one line per scope.
 
 ## 7. Report
 

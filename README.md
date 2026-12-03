@@ -22,5 +22,3 @@ Every skill carries `metadata.maturity` in its frontmatter and a dated log in `E
 ## Credits
 
 `write-skill` adapts ideas from Matt Pocock's `writing-great-skills` (MIT, Copyright (c) 2026 Matt Pocock), GStack's `write-skill` (MIT, Copyright (c) 2026 Garry Tan) and Anthropic's `skill-creator`.
-
-`sync-tickets` reads and writes the `docs/agents/issue-tracker.md` format from Matt Pocock's `setup-matt-pocock-skills` (MIT, Copyright (c) 2026 Matt Pocock).

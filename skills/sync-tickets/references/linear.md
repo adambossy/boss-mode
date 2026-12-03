@@ -1,4 +1,4 @@
-# Linear template for `docs/agents/issue-tracker.md`
+# Linear template for `.scratch/agents/issue-tracker.md`
 
 Ask for the team key and, if the repo maps to one project, its name. Then write this file, with the placeholders filled in:
 
