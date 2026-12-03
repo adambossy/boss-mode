@@ -1,12 +1,12 @@
 ---
-name: what-next
+name: what-should-i-work-on
 description: Pick the three tickets the user should work on next, from the open tickets assigned to them or to nobody, ranked by business impact, priority, deadline, who asked, the user's expertise and effort. Use when asked "what should I work on next?", "what's next for me?", "pick my next ticket", or to prioritize the user's queue.
 argument-hint: "[scope: teams, projects or labels; hours available]"
 metadata:
   maturity: draft
 ---
 
-# What next
+# What should I work on?
 
 A run is done when the user has three ranked tickets in chat, each with its score broken down and a link.
 
