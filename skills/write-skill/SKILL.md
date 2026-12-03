@@ -50,6 +50,8 @@ Then reread sentence by sentence and cut:
 
 Run Anthropic's `skill-creator` skill for the mechanics: 2 to 3 realistic prompts saved as case folders under `evals/`, each run with and without the skill, then its review viewer so the user reads every output and leaves feedback. Its writing guide is replaced by section 2.
 
+The outputs are what the skill produces. When it writes or changes files, save each of those files in full as a run output, and grade the files rather than the agent's closing reply. Lay out each case for review in three columns: what the run started from, the result with the skill, and the result without it. Add this view to skill-creator's viewer, which shows one run per page.
+
 Revise from the feedback, fixing the cause in a way that holds beyond these examples. Repeat until the user approves every output or a round changes nothing.
 
 When the user approves an output, update that case's `case.yaml` to describe it and turn each checkable point of their feedback into a grader, so the case records what good looks like. Keep one case per distinct situation.
