@@ -1,11 +1,11 @@
 ---
-name: clearly-format-report
+name: pretty-print-report
 description: Format dense information as tables, short labeled fields and one-sentence bullets instead of paragraphs. Use when a reply lists several things that share properties, such as people, tasks, records, options, results or events, or when a sentence or bullet would carry two or more links or several facts.
 metadata:
   maturity: draft
 ---
 
-# Clearly format report
+# Pretty print report
 
 A reader scans dense information for one fact at a time. Every fact needs a place the eye can land on by itself. A run is done when items sit in tables, fields sit on their own lines, and everything else is short bullets.
 
