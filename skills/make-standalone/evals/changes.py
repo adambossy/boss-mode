@@ -29,8 +29,9 @@ def read(p):
 
 def origin(path, after):
     """The candidate in source/ or home/ whose text is closest to the copy."""
-    candidates = [p for root in (run / "source", run / "home") for p in root.rglob(path.name)
-                  if p.is_file() and ".git" not in p.parts]
+    # rglob("*") yields real on-disk names; rglob(name) echoes the pattern's case on macOS.
+    candidates = [p for root in (run / "source", run / "home") for p in root.rglob("*")
+                  if p.name == path.name and p.is_file() and ".git" not in p.parts]
     if not candidates:
         return None
     return max(candidates, key=lambda p: (difflib.SequenceMatcher(None, read(p), after).ratio(),
@@ -54,7 +55,8 @@ for line in git("status", "--porcelain", "--untracked-files=all").splitlines():
     diff = "".join(difflib.unified_diff(before.splitlines(True), after.splitlines(True),
                                         fromfile=label, tofile=f"dest/{rel}"))
     same = before == after
-    rows.append(f"| `dest/{rel}` | {kind} | `{label}` | {'identical' if same else 'edited'} |")
+    copy = "written by the run" if label == "(no origin found)" else "identical" if same else "edited"
+    rows.append(f"| `dest/{rel}` | {kind} | `{label}` | {copy} |")
     if not same:
         sections.append(f"### `dest/{rel}`\n\n```diff\n{diff or '(no text)'}\n```\n")
 
