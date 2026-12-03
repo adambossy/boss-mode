@@ -1,4 +1,0 @@
-# Evidence
-
-- 2026-12-03: first draft. Ran both eval cases (long-postmortem, short-note). The runs found unclear rules for dropping sections, the last heading, word counting and finding pstack's technical-writing, so those rules were fixed. Blind reruns then passed the length and section-count checks. Outputs not yet reviewed by the user.
-- 2026-12-03: compared four ways to keep section 1 short without a word count. The user picked "what you would say if someone asked what the source is about in passing" from the outputs. Sizes became relative (each section about twice the one before), and sections stop at two-thirds of the source length. A rerun of both cases met every grader: long-postmortem gave 24, 52, 118 and 219 words, and short-note gave 20 and 46. The user has not yet approved those final outputs.
